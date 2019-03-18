@@ -15,6 +15,7 @@ Une partie frontend sera également créée pour faire une démonstration de l'A
 ### Supplémentaires
 
 - Partager avec un autre user, accepter / refuser
+- Team utilisateurs
 - Google maps pour le lieu
 - Tasklist
 
