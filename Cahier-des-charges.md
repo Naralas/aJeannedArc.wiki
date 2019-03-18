@@ -42,8 +42,7 @@ Une partie frontend sera également créée pour faire une démonstration de l'A
 - datetime (date et heure)
 - done
 
-**AppointmentPeople** faut trouver un autre nom
-combo des gens qui pourraient être là
+**AppointmentPeople** lien entre les gens qui sont présents à tel rdv
 - appointmentID
 - userID
 - presence
