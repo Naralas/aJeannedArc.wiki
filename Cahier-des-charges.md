@@ -48,7 +48,7 @@ Une partie frontend sera également créée pour faire une démonstration de l'A
 - presence
 
 **Presence**
-si le type a été invité, a refusé, a accepté etc
+En attente, Accepté, Refusé, etc.
 - id
 - text 
 
