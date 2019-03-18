@@ -1,6 +1,3 @@
-**Membres** : Grava Maxime, Herbelin Ludovic, Vorpe Fabien
-INF3-DLM-a
-
 ## Principe
 Création d'un webservice (API) avec ASP.NET Core MVC pour la gestion d'un agenda, selon la philosophie REST.
 
