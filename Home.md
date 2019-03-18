@@ -2,4 +2,4 @@
 
 INF3-DLM-a
 
-Agenda API with ASP.NET Core backend and probably Angular FrontEnd. 
+Agenda API with ASP.NET Core backend and probably Angular frontend.
